@@ -1,0 +1,8 @@
+{
+  "appId": "com.remon.watersewagecollector",
+  "appName": "مجمع بنود المياه والصرف",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "water-sewage-collector-apk",
+  "version": "1.0.0",
+  "description": "تطبيق أندرويد لمستخرج ومجمع بنود المياه والصرف",
+  "main": "www/index.html",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/filesystem": "^6.1.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
